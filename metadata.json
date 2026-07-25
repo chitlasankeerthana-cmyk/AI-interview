@@ -1,0 +1,6 @@
+{
+  "name": "IntervAI",
+  "description": "The enterprise-grade platform for AI-powered resume analysis, live mock interviews, and personalized coaching.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
